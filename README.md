@@ -1,11 +1,13 @@
-## Weclome to my profile
-# С наступающим новым годом !
-<p align="center">
-  <img src="./video_2026-12-08_10-24-21.gif" height="`300" alt="Banner">
-</p>
+### Welcome to my profile
 
-I'm a 1st-year Computer Science student starting my journey in programming!
+## С наступающим новым годом !
 
--  Currently learning **C** and core programming fundamentals.
--  Here I'll be uploading my university **labs**, practice tasks, and first pet projects.
--  Open to learning new technologies and improving my coding skills every day.
+<img align="left" src="./video_2026-12-08_10-24-21.gif" height="190" alt="Banner">
+
+I'm a 1st-year Computer Science student starting my journey in programming! 🎓
+
+- 🌱 Currently learning **C** and core programming fundamentals.
+- 💻 Here I'll be uploading my university **labs**, practice tasks, and first pet projects.
+- 🚀 Open to learning new technologies and improving my coding skills every day.
+
+<br clear="left"/>
